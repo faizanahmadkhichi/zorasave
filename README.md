@@ -1,6 +1,6 @@
 # ZoraSave — Free Android Video & Audio Downloader
 
-**ZoraSave** is a free Android app by [FAK LABS](https://faizankhichi.me/) that saves videos, songs, and photos from 1,000+ web sources — directly on your phone, with no ads and no tracking.
+**ZoraSave** is a free Android app by [FAK LABS](https://faizankhichi.me/) that saves videos, songs, and photos from 1,000+ web sources — directly on your phone, with no ads and anonymous usage stats.
 
 **Official site:** https://zorasave.faizankhichi.me/
 
@@ -28,7 +28,7 @@ Get the latest APK from the official site:
 - **A player for your library** — everything you save plays in ZoraSave itself, with an equalizer, live visualizer, and subtitles saved alongside your videos.
 - **Built-in media browser** — open any webpage inside ZoraSave to inspect detected videos, audio tracks, and images in one clean list.
 - **Offline library** — feeds, recent searches, shows, and playlists stay cached on your phone, opening cleanly even with zero internet connection.
-- **Private by design** — everything runs on your device. There is no ZoraSave server in the middle, no analytics, and nothing you do is uploaded anywhere. Google sign-in is completely optional and lives in Settings.
+- **Local downloads, anonymous stats** — downloads, playback, and conversion run on your phone, and media is fetched directly from each source. ZoraSave sends limited anonymous statistics described in the [privacy policy](https://zorasave.faizankhichi.me/privacy). Google sign-in is completely optional and lives in Settings.
 
 ## Links
 
